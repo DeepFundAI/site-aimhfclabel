@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>AimHfcLabel Local v1.0.1 — US EPA 40 CFR 84.54 / 84.58 / 84.64 AIM Act HFC Prepress</title>
+  <meta name="description" content="100% browser-local US EPA AIM Act 40 CFR 84.54, 84.58, and 84.64 HFC compliance label prepress studio updated for 91 FR 31329 (effective 2026-07-27), with Appendix A GWP calculator, local vector QR codes, DeviceCMYK PDFs, SVG, R12 DXF, and 1200px e-commerce PNGs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aimhfclabel.deepfundai.com/">
+  <link rel="manifest" href="./manifest.json">
+  <meta property="og:title" content="AimHfcLabel Local v1.0.1 — US EPA 40 CFR 84.54 / 84.58 / 84.64 AIM Act HFC Prepress">
+  <meta property="og:description" content="Zero-upload browser-local 40 CFR 84.58 HFC nameplate, servicing component, foam/aerosol, and e-commerce compliance studio updated for EPA 91 FR 31329 (2026-07-27) with pure-local ISO 18004 QR codes and DeviceCMYK PDFs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aimhfclabel.deepfundai.com/">
+  <meta property="og:image" content="https://aimhfclabel.deepfundai.com/assets/og-aimhfclabel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AimHfcLabel Local v1.0.1 — US EPA 40 CFR 84.58 AIM Act HFC Prepress">
+  <meta name="twitter:description" content="Zero-upload 40 CFR 84.54 / 84.58 / 84.64 HFC compliance label studio (91 FR 31329, eff. 2026-07-27): Appendix A GWP math, local vector QR, DeviceCMYK PDFs, SVG, and R12 laser DXF.">
+  <meta name="twitter:image" content="https://aimhfclabel.deepfundai.com/assets/og-aimhfclabel.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">40 CFR 84</span>
+        <div>
+          <span class="brand-title">AimHfcLabel Local v1.0.1</span>
+          <span class="brand-sub">US EPA 40 CFR &sect;&sect;84.54 / 84.58 / 84.64 AIM Act HFC Prepress (91 FR 31329 &middot; Eff. 2026-07-27)</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary">
+        <a class="nav-pill active" href="./">HFC Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV (18 Cols)</a>
+        <a class="nav-pill" href="./cfr-84-58-hfc-guide/">CFR 84.58 Guide</a>
+        <a class="nav-pill" id="about-open" href="#about-modal">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Prepress Utility (Free Local Preview &middot; salesEnabled: false) &middot; Not affiliated with, endorsed by, or approved by the U.S. EPA. Based strictly on public-domain eCFR 40 CFR &sect;&sect;84.52, 84.54, 84.58, 84.64 &amp; Appendix A (including 91 FR 31329 / 2026-10387, effective 2026-07-27) without copying closed ASHRAE standard text; finished labels must be printed or laser-etched onto durable weather-resistant contrasting stock affixed to an external surface.</div>
+
+    <section class="kpi-strip" aria-label="Regulatory Prepress Highlights">
+      <div class="kpi-card"><div class="kpi-label">2026 Final Rule</div><div class="kpi-val">91 FR 31329 &middot; Strict GWP &lt; Limit</div></div>
+      <div class="kpi-card"><div class="kpi-label">GWP &amp; Restricted Lists</div><div class="kpi-val">18 App. A HFCs + 30 Blends + 3 Lists</div></div>
+      <div class="kpi-card"><div class="kpi-label">Local Vector QR</div><div class="kpi-val">ISO 18004 ECC M &middot; DeviceCMYK 0 RGB</div></div>
+      <div class="kpi-card"><div class="kpi-label">5 Prepress Outputs</div><div class="kpi-val">1:1 &amp; Sheet PDF &middot; SVG &middot; R12 DXF &middot; PNG</div></div>
+    </section>
+
+    <div class="workbench">
+      <div class="col">
+        <section class="card">
+          <h2>1. Quick Presets, Modality, Subsector &amp; Entity Role</h2>
+          <div id="preset-bar" class="preset-bar mb-10" aria-label="AIM Act HFC Label Presets"></div>
+          <div class="grid-3">
+            <div class="field">
+              <label for="label-mode">Statutory Label Modality</label>
+              <select id="label-mode">
+                <option value="nameplate_4x2">4.00&quot; &times; 2.00&quot; Equipment Nameplate (8-Up Letter)</option>
+                <option value="nameplate_5x3_qr" selected>5.00&quot; &times; 3.00&quot; HVACR Nameplate + QR (4-Up Landscape)</option>
+                <option value="compact_component_3x1_5">3.00&quot; &times; 1.50&quot; Specified Component (10-Up Letter)</option>
+                <option value="foam_aerosol_3x2">3.00&quot; &times; 2.00&quot; Foam / Aerosol Label (10-Up Letter)</option>
+                <option value="ecommerce_card_4x4">4.00&quot; &times; 4.00&quot; E-Commerce Compliance Card (4-Up / 1200px PNG)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="color-mode">Ink / Laser Etch Mode</label>
+              <select id="color-mode">
+                <option value="cmyk_industrial" selected>Industrial Dual-Color CMYK (Black + Safety Yellow / Red)</option>
+                <option value="mono_etch">Monochrome Thermal / Laser Etch (100% Process Black)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="entity-role">Entity Role (&sect;84.52 / &sect;84.58)</label>
+              <select id="entity-role">
+                <option value="product">Product (Self-Contained / Factory-Charged)</option>
+                <option value="system" selected>System (Field-Assembled / Field-Charged)</option>
+                <option value="specified_component">Specified Component (&sect;84.52 Servicing Part)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2 mt-8">
+            <div class="field">
+              <label for="subsector">EPA AIM Act Subsector (40 CFR &sect;84.54 &middot; 91 FR 31329)</label>
+              <select id="subsector">
+                <option value="rachp_retail_remote" selected>Retail Food &mdash; Remote Condensing Units (2026 &lt;1400 &rarr; 2032)</option>
+                <option value="rachp_supermarket">Retail Food &mdash; Supermarket Systems (2027 &lt;1400 &rarr; 2032)</option>
+                <option value="rachp_cold_storage">Cold Storage Warehouse Systems (2026 &lt;700 &rarr; 2032 &lt;150/&lt;300)</option>
+                <option value="rachp_res_lc_ac_hp_split">Residential &amp; Light Commercial AC/HP Systems (Split, Non-VRF)</option>
+                <option value="rachp_res_lc_ac_hp_self">Residential &amp; Light Commercial AC/HP (Self-Contained)</option>
+                <option value="rachp_vrf">Variable Refrigerant Flow (VRF) AC/HP Systems</option>
+                <option value="rachp_dehumidifier">Residential Dehumidifiers</option>
+                <option value="rachp_household_fridge">Household Refrigerators &amp; Freezers</option>
+                <option value="rachp_retail_standalone">Retail Food Refrigeration &mdash; Stand-Alone Units</option>
+                <option value="rachp_vending">Vending Machines</option>
+                <option value="rachp_intermodal">Refrigerated Transport &mdash; Intermodal Containers (&ge; &minus;35 &deg;C)</option>
+                <option value="rachp_transport_road_marine">Refrigerated Transport &mdash; Road &amp; Marine (21-List)</option>
+                <option value="rachp_ice_self">Automatic Commercial Ice Machines &mdash; Self-Contained</option>
+                <option value="rachp_ice_remote">Automatic Commercial Ice Machines &mdash; Remote Condenser (21-List)</option>
+                <option value="rachp_food_proc_self">Refrigerated Food Processing &amp; Dispensing &mdash; Self-Contained</option>
+                <option value="rachp_food_proc_remote">Refrigerated Food Processing &amp; Dispensing &mdash; Remote Condenser (38-List)</option>
+                <option value="rachp_chiller_comfort">Chillers &mdash; Comfort Cooling</option>
+                <option value="rachp_chiller_icerink">Chillers &amp; Systems &mdash; Ice Rinks</option>
+                <option value="rachp_chiller_ipr">Chillers &mdash; Industrial Process Refrigeration (IPR)</option>
+                <option value="rachp_ipr_no_chiller">Industrial Process Refrigeration (Without Chillers)</option>
+                <option value="rachp_datacenter">Data Center, ITEF &amp; Computer Room Cooling</option>
+                <option value="mvac_light_duty">MVAC &mdash; Light-Duty Passenger Cars &amp; Trucks (MY 2025+)</option>
+                <option value="mvac_medium_heavy">MVAC &mdash; Medium/Heavy-Duty Vehicles (MY 2028+)</option>
+                <option value="mvac_nonroad">MVAC &mdash; Certain Nonroad Vehicles (2028-01-01)</option>
+                <option value="foam_general">Foam Products (Polyurethane, XPS, Phenolic, Polyolefin, Spray)</option>
+                <option value="foam_space_military">Foam Products &mdash; Space &amp; Military Applications</option>
+                <option value="aerosol_general">Aerosol Products (2025 &lt;150 + 15-Use Exemption to 2028)</option>
+              </select>
+            </div>
+            <div class="field" data-section="component">
+              <label for="component-type">Specified Component Type (&sect;84.52 Five Types)</label>
+              <select id="component-type">
+                <option value="condensing_unit">Condensing Unit</option>
+                <option value="condenser">Condenser</option>
+                <option value="compressor" selected>Compressor</option>
+                <option value="evaporator_unit">Evaporator Unit</option>
+                <option value="evaporator">Evaporator</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mode-panel">
+            <h3>2. Regulated Substance / Blend &amp; &sect;84.64 GWP Calculation</h3>
+            <div class="grid-2">
+              <div class="field">
+                <label for="refrigerant-preset">Substance / Blend Preset (Appendix A + &sect;84.64(b))</label>
+                <select id="refrigerant-preset">
+                  <option value="R-448A" selected>R-448A (GWP 1386.1)</option>
+                  <option value="R-449A">R-449A (GWP 1396.3)</option>
+                  <option value="R-454B">R-454B (GWP 465.4)</option>
+                  <option value="R-32">R-32 / HFC-32 (GWP 675)</option>
+                  <option value="R-454A">R-454A (GWP 236.9)</option>
+                  <option value="R-454C">R-454C (GWP 145.9)</option>
+                  <option value="R-455A">R-455A (GWP 145.9)</option>
+                  <option value="R-513A">R-513A (GWP 629.8)</option>
+                  <option value="R-515B">R-515B (GWP 287.5)</option>
+                  <option value="R-410A">R-410A (GWP 2087.5)</option>
+                  <option value="R-404A">R-404A (GWP 3921.6)</option>
+                  <option value="R-407A">R-407A (GWP 2107)</option>
+                  <option value="R-407C">R-407C (GWP 1773.9)</option>
+                  <option value="R-507A">R-507A (GWP 3985)</option>
+                  <option value="HFC-134a">HFC-134a (GWP 1430)</option>
+                  <option value="HFC-152a">HFC-152a (GWP 124)</option>
+                  <option value="HFC-245fa">HFC-245fa (GWP 1030)</option>
+                  <option value="HFC-43-10mee">HFC-43-10mee (GWP 1640)</option>
+                  <option value="HFC-227ea">HFC-227ea (GWP 3220)</option>
+                  <option value="R-290">R-290 Propane (Non-HFC &middot; GWP 3.3)</option>
+                  <option value="R-744">R-744 CO2 (Non-HFC &middot; GWP 1)</option>
+                  <option value="HFO-1234yf">HFO-1234yf (Non-HFC &middot; GWP 1)</option>
+                  <option value="custom_blend">Custom Blend (Enter Mass Fractions Below)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="chemical-display">Label Chemical / Designation Text (&sect;84.58(a)(1))</label>
+                <input id="chemical-display" type="text" value="R-448A" autocomplete="off">
+              </div>
+            </div>
+            <div class="field mt-8" data-section="custom_blend">
+              <label for="custom-blend-spec">Custom Blend Constituents (Nominal Mass %, Sum 100.00% &plusmn; 0.01%)</label>
+              <input id="custom-blend-spec" type="text" placeholder="e.g., HFC-32:68.9, HFO-1234yf:31.1" autocomplete="off">
+            </div>
+            <span class="field-hint">Blends without any Appendix A regulated HFC (such as pure R-290 or R-744) trigger EXEMPT_NO_REGULATED_HFC and block misleading &sect;84.58 labels.</span>
+          </div>
+
+          <div class="mode-panel" data-section="date">
+            <h3>3. Manufacture / First-Charge Date or Model Year (&sect;84.58(a)(2), (c)(3))</h3>
+            <div class="grid-2">
+              <div class="field" data-section="non_mvac">
+                <label for="mfg-date">Manufacture or First-Charge Date (YYYY-MM-DD / YYYY-MM / YYYY)</label>
+                <input id="mfg-date" type="text" value="2026-08-15" autocomplete="off">
+              </div>
+              <div class="field" data-section="mvac">
+                <label for="model-year">MVAC Model Year (2025&ndash;2035, MVAC Subsectors Only)</label>
+                <input id="model-year" type="text" value="2026" inputmode="numeric" autocomplete="off">
+              </div>
+            </div>
+            <div class="check-row" data-section="field_charge_blank">
+              <label><input id="field-charge-blank" type="checkbox"> Print blank field-charge underline box (DATE OF FIRST CHARGE: _______________)</label>
+            </div>
+          </div>
+
+          <div class="mode-panel" data-section="charge">
+            <h3>4. Refrigerant Charge Capacity &amp; Cascade Staging (&sect;84.58(a)(3)-(4))</h3>
+            <div class="grid-3">
+              <div class="field">
+                <label for="charge-value">Full Charge Value</label>
+                <input id="charge-value" type="text" value="240" inputmode="decimal" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="charge-unit">Charge Unit</label>
+                <select id="charge-unit">
+                  <option value="lb" selected>Pounds (lb)</option>
+                  <option value="g">Grams (g)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="charge-band">Label Threshold Expression</label>
+                <select id="charge-band">
+                  <option value="exact" selected>Exact Charge Capacity</option>
+                  <option value="gte_200lb">&ge; 200 lb Threshold Band</option>
+                  <option value="lt_200lb">&lt; 200 lb Threshold Band</option>
+                  <option value="lte_500g">&le; 500 g Threshold Band (GWP &lt; 150)</option>
+                  <option value="gt_500g">&gt; 500 g Threshold Band (38-List)</option>
+                </select>
+              </div>
+            </div>
+            <div class="check-row" data-section="cascade_high_side">
+              <label><input id="cascade-high-side" type="checkbox"> High-temperature side of a cascade system (300 GWP tier where applicable)</label>
+            </div>
+          </div>
+
+          <div class="mode-panel" data-section="ice">
+            <h3>5. Automatic Commercial Ice Machine Harvest Rate (&sect;84.58(a)(5))</h3>
+            <div class="grid-3">
+              <div class="field">
+                <label for="ice-type">Ice Machine Type</label>
+                <select id="ice-type">
+                  <option value="batch" selected>Batch Type (1,000 lb/24h Split)</option>
+                  <option value="continuous">Continuous Type (1,200 lb/24h Split)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="harvest-rate">Harvest Rate (lb ice / 24h)</label>
+                <input id="harvest-rate" type="text" value="850" inputmode="decimal" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="harvest-band">Harvest Threshold Expression</label>
+                <select id="harvest-band">
+                  <option value="exact" selected>Exact Harvest Rate (lb/24h)</option>
+                  <option value="lte_limit">Up to Threshold (&le; 1,000 Batch / &le; 1,200 Cont.)</option>
+                  <option value="gt_limit">Above Threshold (&gt; 1,000 Batch / &gt; 1,200 Cont.)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="mode-panel" data-section="ipr">
+            <h3>6. Design Fluid / Evaporator Temperature Range (&sect;84.58(a)(6) &amp; Intermodal)</h3>
+            <div class="grid-2">
+              <div class="field">
+                <label for="temp-min-c">Minimum Design Temperature (&deg;C)</label>
+                <input id="temp-min-c" type="text" value="-20" inputmode="decimal" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="temp-max-c">Maximum Design Temperature (&deg;C)</label>
+                <input id="temp-max-c" type="text" value="5" inputmode="decimal" autocomplete="off">
+              </div>
+            </div>
+            <span class="field-hint">IPR chillers and systems without chillers check &minus;30 &deg;C (&minus;22 &deg;F) and &minus;50 &deg;C (&minus;58 &deg;F) tiers; intermodal containers check &minus;35 &deg;C (&minus;31 &deg;F).</span>
+          </div>
+
+          <div class="mode-panel" data-section="rachp_exemptions">
+            <h3>7. 2026 Reconsideration &amp; Statutory Scope Exemptions (91 FR 31329)</h3>
+            <div class="check-row">
+              <label data-section="exempt_pre2025"><input id="pre2025-components" type="checkbox"> Pre-2025 / pre-2026 specified components (system assembly exemption only &mdash; split AC/HP &amp; VRF)</label>
+              <label data-section="exempt_permit2023"><input id="building-permit-2023" type="checkbox"> Building permit issued before 2023-10-05 (+1 yr system install extension where applicable)</label>
+              <label data-section="exempt_semi100"><input id="semiconductor-lte100" type="checkbox"> Semiconductor manufacturing IPR / chiller up to 100 lb (exact charge &le; 100 lb required; extended to 2030-01-01)</label>
+              <label data-section="exempt_lab_centrifuge"><input id="lab-centrifuge" type="checkbox"> Laboratory refrigerated centrifuge / shaker product (extended to 2028-01-01)</label>
+              <label data-section="exempt_ul621"><input id="ul621-scope" type="checkbox"> Within UL 621 Ice Cream Makers scope (food dispensing extended to 2028-01-01)</label>
+            </div>
+          </div>
+
+          <div class="mode-panel" data-section="foam">
+            <h3>8. Foam &amp; Aerosol Disclosure (&sect;84.58(c)(2) &amp; &sect;84.54(a)(16))</h3>
+            <div class="grid-2">
+              <div class="field">
+                <label for="foam-gwp-claim">Multi-HFC / High-GWP Disclosure Mode</label>
+                <select id="foam-gwp-claim">
+                  <option value="weights" selected>Print Relative HFC Weight Proportions</option>
+                  <option value="gwp_lt_150">Print Statutory &quot;GWP&lt;150&quot; Claim (Validated Only)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="foam-weights-text">Relative Blowing Agent / Propellant Weight Text</label>
+                <input id="foam-weights-text" type="text" value="HFC-152a 100%" autocomplete="off">
+              </div>
+            </div>
+            <div class="check-row" data-section="aerosol_exempt">
+              <label><input id="aerosol-exempt-use" type="checkbox"> Qualifying 40 CFR &sect;84.54(a)(16)(i) exempt aerosol use (HFC-134a / 43-10mee / 245fa through 2027-12-31)</label>
+            </div>
+          </div>
+
+          <div class="mode-panel">
+            <h3>9. Equipment Identity &amp; Local Vector QR Code (&sect;84.58(e))</h3>
+            <div class="grid-3">
+              <div class="field">
+                <label for="oem-name">OEM / Importer Name</label>
+                <input id="oem-name" type="text" value="NORTHSTAR COLD CHAIN INC." autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="model-number">Model Number</label>
+                <input id="model-number" type="text" value="NS-RCU-448A" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="serial-number">Serial / Lot Number</label>
+                <input id="serial-number" type="text" value="2608-448-0091" autocomplete="off">
+              </div>
+            </div>
+            <div class="mt-8" data-section="qr">
+              <div class="check-row mb-8">
+                <label><input id="qr-enabled" type="checkbox" checked> Embed pure-local ISO/IEC 18004 vector QR code (&sect;84.58(e), ECC M, 4-module quiet zone)</label>
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label for="qr-url">QR Target URL (Strict https:// Only)</label>
+                  <input id="qr-url" type="url" value="https://example.org/compliance/ns-rcu-448a" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="qr-caption">Mandatory Adjacent QR Purpose Caption</label>
+                  <input id="qr-caption" type="text" value="Scan QR code for 40 CFR 84.58 HFC compliance disclosure" autocomplete="off">
+                </div>
+              </div>
+            </div>
+            <div class="check-row mt-8">
+              <label><input id="include-bleed" type="checkbox" checked> Include press bleed &amp; non-overlapping crop marks</label>
+              <label><input id="include-cutline" type="checkbox" checked> Include vector cutline layer (SVG preview &amp; export)</label>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="card">
+          <h2>Live 40 CFR &sect;84.54 / &sect;84.58 Audit &amp; 1:1 Vector Preview</h2>
+          <div id="compliance-banner" class="compliance-banner ok" aria-live="polite">40 CFR &sect;84.54 / &sect;84.58 compliance engine initializing...</div>
+          <div id="spec-summary" class="spec-summary" aria-live="polite"></div>
+          <div id="math-summary" class="math-summary" aria-live="polite"></div>
+          <div id="validation-panel" class="gate-box ok mb-10" aria-live="polite">Checking 91 FR 31329 GWP limit, restricted lists, &sect;84.58 mandatory fields, and QR URL...</div>
+
+          <div class="svg-frame" id="svg-preview" aria-label="1:1 Vector AIM Act HFC Compliance Label Preview"></div>
+
+          <div class="export-grid">
+            <button type="button" class="btn primary" id="btn-export-pdf-1up">Download 1:1 DeviceCMYK PDF</button>
+            <button type="button" class="btn primary" id="btn-export-pdf-sheet">Download Multi-Up Letter PDF</button>
+            <button type="button" class="btn accent" id="btn-export-svg">Download Layered Cutline SVG</button>
+            <button type="button" class="btn accent" id="btn-export-dxf">Download 1:1 Laser DXF (R12)</button>
+            <button type="button" class="btn accent" id="btn-export-png">Download 1200&times;1200 E-Com PNG</button>
+            <button type="button" class="btn" id="btn-export-json">Export Validated State JSON</button>
+            <button type="button" class="btn" id="btn-import-json">Import State JSON</button>
+          </div>
+          <input id="json-file-input" type="file" accept=".json,application/json" class="hidden">
+          <div class="status-line" id="export-status">100% browser-local execution (CSP connect-src 'none'). Zero copyright or disclaimer text ever enters exported PDF, SVG, DXF, or PNG artwork.</div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-bar">
+    <div><strong>AimHfcLabel Local v1.0.1</strong> &middot; 100% Browser-Local Zero-Upload DeviceCMYK Prepress &middot; <a href="#about-modal">About &amp; Copyright</a></div>
+    <div class="footer-copyright">&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.</div>
+    <div class="footer-disclaimer">Weather-Resistant Label &amp; Regulatory Disclaimer: Outputs public-domain 40 CFR &sect;&sect;84.52, 84.54, 84.58, 84.64 &amp; Appendix A (91 FR 31329, effective 2026-07-27) digital prepress files only. Not affiliated with the U.S. EPA; reproduces no closed ASHRAE standard text; finished physical labels must be produced on durable weather-resistant contrasting stock affixed to an external surface (not legal advice).</div>
+  </footer>
+
+  <div id="about-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="about-modal-title">About AimHfcLabel Local v1.0.1 &amp; Copyright</h2>
+        <a class="btn btn-sm" id="about-close" href="#top">Close</a>
+      </div>
+      <div class="modal-body">
+        <p><strong>&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved.</strong> Unauthorized mirroring, scraping, or redistribution is prohibited.</p>
+        <p>AimHfcLabel Local runs 100% offline inside your browser (<span class="inline-code">CSP connect-src 'none'</span>, zero cookies, zero external libraries). Generates native DeviceCMYK PDFs (0 RGB, 100% Tz), pure-local ISO/IEC 18004 vector QR codes, layered SVGs, ASCII R12 laser DXFs, and 1200&times;1200 e-commerce PNGs.</p>
+        <p>Independent prepress utility only &mdash; not affiliated with the U.S. EPA and reproduces no closed ASHRAE standard text. Finished physical labels must be printed or laser-etched onto durable weather-resistant high-contrast material and permanently affixed to an external surface per 40 CFR &sect;84.58(d).</p>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="./js/app.mjs"></script>
+</body>
+</html>

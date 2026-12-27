@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV (18 Columns) — AimHfcLabel Local v1.0.1</title>
+  <meta name="description" content="100% browser-local strict 18-column RFC-4180 Batch CSV validator and Multi-Up DeviceCMYK PDF, SVG, and R12 DXF generator for US EPA 40 CFR 84.54, 84.58, and 84.64 AIM Act HFC compliance labels.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aimhfclabel.deepfundai.com/batch-csv/">
+  <meta property="og:title" content="Batch CSV (18 Columns) — AimHfcLabel Local v1.0.1">
+  <meta property="og:description" content="Zero-upload 18-column RFC-4180 HVACR, foam, and aerosol batch validator with 2026-07-27 Final Reconsideration Rule (91 FR 31329) gates, local vector QR codes, and DeviceCMYK press sheets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aimhfclabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://aimhfclabel.deepfundai.com/assets/og-aimhfclabel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV (18 Columns) — AimHfcLabel Local v1.0.1">
+  <meta name="twitter:description" content="Zero-upload 18-column AIM Act 40 CFR 84.58 HFC label batch prepress in DeviceCMYK PDF, SVG, and R12 DXF.">
+  <meta name="twitter:image" content="https://aimhfclabel.deepfundai.com/assets/og-aimhfclabel.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">40 CFR 84</span>
+        <div>
+          <span class="brand-title">AimHfcLabel Local v1.0.1</span>
+          <span class="brand-sub">Strict 18-Column RFC-4180 AIM Act HFC &amp; QR Batch Imposition Studio</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary">
+        <a class="nav-pill" href="../">HFC Workbench</a>
+        <a class="nav-pill active" href="./">Batch CSV (18 Cols)</a>
+        <a class="nav-pill" href="../cfr-84-58-hfc-guide/">CFR 84.58 Guide</a>
+        <a class="nav-pill" id="about-open" href="#about-modal">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclosure-strip">Independent Offline Batch Prepress Utility (Free Local Preview &middot; salesEnabled: false) &middot; Not affiliated with, endorsed by, or approved by the U.S. EPA. Implements public-domain eCFR 40 CFR &sect;&sect;84.52, 84.54, 84.58, 84.64 &amp; Appendix A (including 91 FR 31329, effective 2026-07-27) without copying closed ASHRAE standard text; finished labels must use durable weather-resistant contrasting stock affixed to an external surface.</div>
+
+    <section class="card mb-14">
+      <h2>1. Strict 18-Column RFC-4180 HVACR, Foam &amp; Aerosol Batch CSV Input</h2>
+      <p class="muted-txt">Required exact 18-column header: <span class="inline-code">row_id,label_mode,subsector,entity_role,component_type,refrigerant_code,mfg_date,charge_value,charge_unit,cascade_high_side,ice_type,harvest_rate,temp_min_c,temp_max_c,foam_gwp_claim,qr_url,qr_caption,copies</span></p>
+      <p class="muted-txt">Fail-closed rules: supports all 5 modalities (<span class="inline-code">nameplate_4x2</span>, <span class="inline-code">nameplate_5x3_qr</span>, <span class="inline-code">compact_component_3x1_5</span>, <span class="inline-code">foam_aerosol_3x2</span>, <span class="inline-code">ecommerce_card_4x4</span>). Rejects unknown, duplicate, missing, or extra columns; hard-blocks duplicate sanitized <span class="inline-code">row_id</span> filenames, non-integer <span class="inline-code">copies</span> outside 1&ndash;24, missing required <span class="inline-code">component_type</span> or <span class="inline-code">charge_unit</span>, invalid MVAC dates, strict <span class="inline-code">GWP &ge; limit</span> or restricted-list substances (including equivalent <span class="inline-code">custom_blend</span> formulations) on <span class="inline-code">product</span>/<span class="inline-code">system</span> rows, non-regulated HFC-free blends (<span class="inline-code">EXEMPT_NO_REGULATED_HFC</span>), false foam/aerosol <span class="inline-code">GWP&lt;150</span> claims, and non-<span class="inline-code">https://</span> QR targets or missing QR purpose captions.</p>
+      <div class="preset-bar mb-10">
+        <button type="button" class="btn accent btn-sm" id="btn-load-sample-csv">Load Sample AIM HFC CSV</button>
+        <button type="button" class="btn btn-sm" id="btn-parse-csv">Validate &amp; Parse CSV</button>
+        <label class="btn btn-sm" for="csv-file-input">Upload Local CSV<input id="csv-file-input" type="file" accept=".csv,text/csv" class="hidden"></label>
+        <button type="button" class="btn primary btn-sm" id="btn-batch-pdf-sheet">Export Multi-Up DeviceCMYK Sheet PDF</button>
+      </div>
+      <div class="field">
+        <label for="csv-textarea">CSV Content (100% browser-local execution; zero cloud upload)</label>
+        <textarea id="csv-textarea" rows="10" spellcheck="false"></textarea>
+      </div>
+      <div id="csv-summary" class="gate-box ok mt-10">Load the sample AIM Act HFC CSV or paste strict 18-column rows to run fail-closed 40 CFR &sect;&sect;84.54, 84.58 &amp; 84.64 validation.</div>
+      <div id="csv-errors" class="alert-box hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Per-Row Statutory Audit &amp; Single-Row Prepress Export</h2>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th>Row ID</th><th>Mode &amp; Subsector</th><th>Substance &amp; GWP</th><th>Copies</th><th>Status</th><th>Diagnostics</th><th>Row Export (PDF / SVG / DXF)</th></tr></thead>
+          <tbody id="csv-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div><strong>AimHfcLabel Local v1.0.1</strong> &middot; Offline 40 CFR &sect;&sect;84.54 / 84.58 / 84.64 AIM Act HFC Batch Prepress Engine &middot; <a href="#about-modal">About &amp; Copyright</a></div>
+    <div class="footer-copyright">&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.</div>
+    <div class="footer-disclaimer">Weather-Resistant Label &amp; Regulatory Disclaimer: Prepress vector aid for public-domain US EPA 40 CFR &sect;&sect;84.52, 84.54, 84.58, 84.64 &amp; Appendix A (91 FR 31329, effective 2026-07-27) only. Not affiliated with the U.S. EPA; reproduces no closed ASHRAE standard text; finished labels must use durable weather-resistant contrasting stock affixed to an external surface (not legal advice).</div>
+  </footer>
+
+  <div id="about-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="about-modal-title">About AimHfcLabel Local v1.0.1 &amp; Copyright</h2>
+        <a class="btn btn-sm" id="about-close" href="#top">Close</a>
+      </div>
+      <div class="modal-body">
+        <p><strong>&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved.</strong> Unauthorized mirroring, scraping, or redistribution is prohibited.</p>
+        <p>Offline 18-column RFC-4180 HVACR, foam, and aerosol batch validator and DeviceCMYK Multi-Up PDF, SVG, and ASCII R12 laser DXF generator for US EPA 40 CFR &sect;&sect;84.54, 84.58, and 84.64 (including 91 FR 31329, effective 2026-07-27). Zero cloud uploads, zero cookies, strict <span class="inline-code">connect-src 'none'</span>.</p>
+        <p>Independent prepress utility only &mdash; not affiliated with the U.S. EPA and reproduces no closed ASHRAE standard text. Manufacturers and importers remain responsible for printing or laser-etching physical labels onto durable weather-resistant high-contrast stock affixed to an external surface per 40 CFR &sect;84.58(d).</p>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="../js/batch-app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "AimHfcLabel Local v1.0.1",
+  "short_name": "AimHfcLabel",
+  "description": "100% browser-local US EPA AIM Act 40 CFR §§84.54 / 84.58 / 84.64 (91 FR 31329, eff. 2026-07-27) HFC compliance label, exact GWP calculator, local vector ISO/IEC 18004 QR code, DeviceCMYK PDF, 1:1 laser-etch R12 DXF, 1200x1200 e-commerce PNG & 18-column batch CSV prepress tool.",
+  "author": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

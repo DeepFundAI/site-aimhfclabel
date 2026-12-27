@@ -1,0 +1,19 @@
+{
+  "appName": "AimHfcLabel Local",
+  "version": "1.0.1",
+  "workId": "aimhfclabel-local",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "proUnlocked": false,
+  "freeCsvRowLimit": 100,
+  "plannedPricingAnchor": "Creem $29 OEM / $59 HVACR Batch+QR One-Time License (Inactive — Free Local Preview)",
+  "copyrightNotice": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.",
+  "standards": [
+    "US EPA 40 CFR §84.54 (incl. 91 FR 31329 / 2026-10387, eff. 2026-07-27) — Strict GWP < Limit Phasedown Engine, 5 Major 2026 Reconsideration Rules, 3 Statutory Prohibited Lists & 3-Year Sell-Through Cutoffs",
+    "US EPA 40 CFR §84.64 & Part 84 Appendix A — Exact 100-Year GWP Calculator (All 18 Regulated HFCs + All 30 Table 1 Constituents + Custom Blend 100% Mass-Fraction Gate & Non-HFC Exemption Guard)",
+    "US EPA 40 CFR §84.58(a)-(f) — Permanent Equipment, Field-Charged System, Specified Component ('For servicing existing equipment only'), Foam/Aerosol ('GWP<150' Anti-Misrepresentation Gate), On-Product Vector QR Code & E-Commerce Compliance Card",
+    "Pure Local Zero-Dependency ISO/IEC 18004 QR Code (Model 2, ECC M, 4-Module Quiet Zone) Rendered to Native DeviceCMYK PDF, 3-Layer SVG & 1:1 Laser-Etch AutoCAD R12 DXF",
+    "Native DeviceCMYK Vector PDF (0 RGB, 100% Tz, WinAnsi AFM, ISO TrimBox/BleedBox & Zero-Overlap Multi-Up US Letter Sheets), 1200x1200 E-Commerce PNG & Strict 18-Column RFC-4180 Batch CSV"
+  ],
+  "regulatoryBoundaryNotice": "Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Generated solely from public current eCFR 40 CFR §§84.52, 84.54, 84.58, 84.64 & Appendix A (including EPA Final Reconsideration Rule 91 FR 31329, published 2026-05-26, effective 2026-07-27). Not affiliated with, endorsed by, certified by, or approved by the US Environmental Protection Agency (EPA); does NOT constitute legal advice and does NOT reproduce any closed-source ASHRAE standard text. Finished physical labels MUST be produced on weather-resistant, high-contrast durable stock affixed permanently to an external surface per 40 CFR §84.58(d)."
+}
